@@ -1,0 +1,46 @@
+{
+  "name": "Keyz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Keyz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "KEYZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Voice"
+    },
+    {
+      "parameter": 3,
+      "label": "Ctrl 1"
+    },
+    {
+      "parameter": 2,
+      "label": "Keys"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Ctrl 2"
+    },
+    {
+      "parameter": 1,
+      "label": "Dry"
+    },
+    {
+      "parameter": 8,
+      "label": "Strike"
+    }
+  ],
+  "file32": "VST/keyz-arm32.so",
+  "file64": "VST/keyz-arm64.so",
+  "description": "Turns guitar, bass, synths or loops into nine keyboards and mallets: Bright Tine, Reed, Phase Case, Marimba, Stage 88, Tri Chorus, Vibes, Perc Organ and Steel Drum. Chords work, no MIDI needed. Two controls that change job with the voice, plus Tone, Strike, Drive, Attack, Chorus, Space, Spread and a BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
